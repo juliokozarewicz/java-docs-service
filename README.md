@@ -13,6 +13,8 @@ Supports Elements, Swagger UI, Redocly, and generates OpenAPI JSON.
 ## Environment Variables
 
 ```properties
-APPLICATION_TITLE=Java Docs Service
-PUBLIC_DOMAIN=example.com
-HELLOWORLD_BASE_URL=/helloworld
+APPLICATION_TITLE=title
+PUBLIC_DOMAIN=www.domain.com
+PRIVATE_DOMAIN=192.147.0.85
+DOCUMENTATION_PORT=8080
+DOCUMENTATION_BASE_URL=api/v1/documentation
