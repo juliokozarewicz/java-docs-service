@@ -1,0 +1,18 @@
+[
+
+  // common
+  {
+    "APPLICATION_TITLE": "",
+    "PUBLIC_DOMAIN": "",
+    "PRIVATE_DOMAIN": "",
+
+    // server
+    "DOCUMENTATION_PORT": "",
+    "DOCUMENTATION_BASE_URL": ""
+  },
+
+  // documentation-service
+  {
+  }
+
+]
